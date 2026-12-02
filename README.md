@@ -17,9 +17,9 @@
 
 ## About
 
-- **Currently building** — dev tooling; RepoSort turns messy repos into clean, secure, scalable software, plus Python + React apps like coRide and Analyzr.
-- **Currently learning** — sharpening DSA on LeetCode, working through ML notebooks (tracked in `what-iam-learning`).
-- **Ask me about** — Python and full-stack apps shipped on Vercel.
+- **Currently building** — BaseWise: AI powered database management and analysis system
+- **Currently learning** — working on building autonomous AI systems for MSMEs
+- **Ask me about** — Python and data intensive applications , and Machine learning 
 
 ## Tech Stack
 
@@ -55,47 +55,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Vamshi1404&theme=github-dark&hide_border=true&background=0d0d14&stroke=3a3a46&ring=3a3a46&fire=9a9ca6&currStreakNum=e8e8f0&sideNums=e8e8f0&currStreakLabel=9a9ca6&sideLabels=9a9ca6&dates=6b6e78" />
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vamshi1404&theme=default&hide_border=true" alt="GitHub streak" />
   </picture>
-</p>
-
-## Featured Projects
-
-<p align="center">
-  <a href="https://github.com/channi23/RepoSort">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=channi23&repo=RepoSort&theme=github_dark&hide_border=true&card_width=300&bg_color=0d0d14&title_color=e8e8f0&text_color=a7a9b2&icon_color=84868f&border_color=2b2b35" />
-      <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=channi23&repo=RepoSort&theme=default&hide_border=true&card_width=300" />
-    </picture>
-  </a>
-  <a href="https://github.com/channi23/OrangeLens">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=channi23&repo=OrangeLens&theme=github_dark&hide_border=true&card_width=300&bg_color=0d0d14&title_color=e8e8f0&text_color=a7a9b2&icon_color=84868f&border_color=2b2b35" />
-      <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=channi23&repo=OrangeLens&theme=default&hide_border=true&card_width=300" />
-    </picture>
-  </a>
-  <a href="https://github.com/Vamshi1404/BaseWise">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Vamshi1404&repo=BaseWise&theme=github_dark&hide_border=true&card_width=300&bg_color=0d0d14&title_color=e8e8f0&text_color=a7a9b2&icon_color=84868f&border_color=2b2b35" />
-      <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Vamshi1404&repo=BaseWise&theme=default&hide_border=true&card_width=300" />
-    </picture>
-  </a>
-  <a href="https://github.com/Vamshi1404/coRide">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Vamshi1404&repo=coRide&theme=github_dark&hide_border=true&card_width=300&bg_color=0d0d14&title_color=e8e8f0&text_color=a7a9b2&icon_color=84868f&border_color=2b2b35" />
-      <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Vamshi1404&repo=coRide&theme=default&hide_border=true&card_width=300" />
-    </picture>
-  </a>
-  <a href="https://github.com/Vamshi1404/autosong">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Vamshi1404&repo=autosong&theme=github_dark&hide_border=true&card_width=300&bg_color=0d0d14&title_color=e8e8f0&text_color=a7a9b2&icon_color=84868f&border_color=2b2b35" />
-      <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Vamshi1404&repo=autosong&theme=default&hide_border=true&card_width=300" />
-    </picture>
-  </a>
-  <a href="https://github.com/Vamshi1404/Analyzr">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Vamshi1404&repo=Analyzr&theme=github_dark&hide_border=true&card_width=300&bg_color=0d0d14&title_color=e8e8f0&text_color=a7a9b2&icon_color=84868f&border_color=2b2b35" />
-      <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=Vamshi1404&repo=Analyzr&theme=default&hide_border=true&card_width=300" />
-    </picture>
-  </a>
 </p>
 
 ## Trophies & Achievements
